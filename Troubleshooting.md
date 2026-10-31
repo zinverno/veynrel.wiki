@@ -1,6 +1,6 @@
 # Troubleshooting
 
-> **2.3.0 release candidate; stable release is 2.2.1.**
+> **Veynrel 2.3.0 Stable.**
 
 | Symptom | Check and next action |
 | --- | --- |
@@ -21,4 +21,4 @@ Native evidence is Linux desktop with built-in themes. Narrow desktop captures a
 
 Two deliberate `fetch` advisories remain: streaming AI transport and bounded Community transport. GitHub CI is distinct from Obsidian's authenticated hosted Preview. No zero-scanner-finding or complete Stylelint-compliance claim is made.
 
-[Support and safe bug reports](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/SUPPORT.md) · [Providers](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy)
+[Support and safe bug reports](https://github.com/zinverno/veynrel/blob/a82148c225ee9585290a117d5ec36250bb2a6fdd/SUPPORT.md) · [Providers](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy)

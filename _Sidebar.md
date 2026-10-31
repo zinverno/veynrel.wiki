@@ -1,4 +1,4 @@
-**Veynrel 2.3.0 candidate**
+**Veynrel 2.3.0 Stable**
 
 - [Home](https://github.com/zinverno/veynrel/wiki/Home)
 - [Getting started](https://github.com/zinverno/veynrel/wiki/Getting-started)

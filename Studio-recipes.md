@@ -1,6 +1,6 @@
 # Studio recipes
 
-> **2.3.0 release candidate; stable release is 2.2.1.**
+> **Veynrel 2.3.0 Stable.**
 
 ## Turn a saved note into a useful structure
 
@@ -13,9 +13,9 @@ Prerequisites: a configured language-model connection and saved Markdown notes. 
 5. Check local preservation observations and the exact final output. They flag lexical differences, not factual accuracy or complete meaning preservation.
 6. Keep **separate note** selected, check the destination and confirm creation. Open the result beside the original.
 
-![Review before separate-note creation](https://raw.githubusercontent.com/zinverno/veynrel/a25427589443d23997243b3b532caa8b20ed5d25/assets/showcase/2.3.0/studio-review.png)
+![Review before separate-note creation](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio-review.png)
 
-![Separate result beside the unchanged source](https://raw.githubusercontent.com/zinverno/veynrel/a25427589443d23997243b3b532caa8b20ed5d25/assets/showcase/2.3.0/studio-result.png)
+![Separate result beside the unchanged source](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio-result.png)
 
 Workflow demonstration with synthetic notes and controlled responses; not a model-quality benchmark. The source remains unchanged in the separate-result route. The new note contains a source link and result body, not a complete clone with source YAML. New files have no automatic delete/Undo.
 
@@ -25,4 +25,4 @@ Select the source destination only deliberately. Supported original frontmatter 
 
 Limits: at most 20 selected files, 24,000 input characters per note, 48,000 output characters, and recipe-specific token limits. Context allowance is a conservative bound, not tokenizer discovery. No automatic retries or repair calls. Training/nutrition structure is not an accuracy or calorie guarantee.
 
-[Native workflow](https://raw.githubusercontent.com/zinverno/veynrel/a25427589443d23997243b3b532caa8b20ed5d25/assets/showcase/2.3.0/studio.gif) · [Community](https://github.com/zinverno/veynrel/wiki/Community-library) · [History and recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery)
+[Native workflow](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio.gif) · [Community](https://github.com/zinverno/veynrel/wiki/Community-library) · [History and recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery)

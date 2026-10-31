@@ -1,6 +1,6 @@
 # Community library
 
-> **2.3.0 release candidate; stable release is 2.2.1.**
+> **Veynrel 2.3.0 Stable.**
 
 Open **Veynrel Studio → Community**. The local library works independently of online catalog access.
 
@@ -10,7 +10,7 @@ Open **Veynrel Studio → Community**. The local library works independently of 
 4. Open it in Library, select saved notes and follow the separate preparation/consent/Review flow.
 5. Check for updates explicitly. Review differences and local edits; there are no silent updates.
 
-![Community recipe details](https://raw.githubusercontent.com/zinverno/veynrel/a25427589443d23997243b3b532caa8b20ed5d25/assets/showcase/2.3.0/community.png)
+![Community recipe details](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/community.png)
 
 Real native UI and public recipe metadata. Any subsequent generation shown in the media uses synthetic notes and controlled responses, not a model-quality benchmark.
 

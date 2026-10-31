@@ -1,6 +1,6 @@
 # Veynrel user guide
 
-> **2.3.0 release candidate; stable release is 2.2.1.**
+> **Veynrel 2.3.0 Stable.**
 
 Veynrel has two entry points: the **workspace** for vault health, connection review and Recall, and **Studio** for selected-note recipes and editable diagrams.
 
@@ -16,8 +16,8 @@ Veynrel has two entry points: the **workspace** for vault health, connection rev
 | Understand what leaves my device | [Providers and privacy](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy) |
 | Understand writes and recovery | [Safety and history](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) |
 
-![Native workspace](https://raw.githubusercontent.com/zinverno/veynrel/a25427589443d23997243b3b532caa8b20ed5d25/assets/showcase/2.3.0/health.png)
+![Native workspace](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/health.png)
 
 Synthetic vault in real Obsidian; counts describe this fixture only. Model demonstrations elsewhere use controlled responses, not a quality benchmark.
 
-[Help](https://github.com/zinverno/veynrel/wiki/Troubleshooting) · [Contributing](https://github.com/zinverno/veynrel/wiki/Contributing) · [Release notes](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/releases/2.3.0.md)
+[Help](https://github.com/zinverno/veynrel/wiki/Troubleshooting) · [Contributing](https://github.com/zinverno/veynrel/wiki/Contributing) · [Release notes](https://github.com/zinverno/veynrel/blob/a82148c225ee9585290a117d5ec36250bb2a6fdd/docs/releases/2.3.0.md)

@@ -1,6 +1,6 @@
 # Installation and updates
 
-> **Veynrel 2.3.0 Stable.**
+> **Veynrel 2.3.1 Stable.**
 
 ## Stable installation
 
@@ -15,7 +15,7 @@ For manual installation download `main.js`, `manifest.json`, `styles.css` from t
 3. Preserve `data.json`, semantic indexes, Recall state, decisions, `studio/` and other journals. Do not delete or replace the plugin directory.
 4. Restart Obsidian, enable the plugin if necessary, and verify settings and existing local state before starting new work.
 
-![Native Studio library captured during 2.3.0 release preparation](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio-library.png)
+![Native Studio library captured during 2.3.0 release preparation](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/studio-library.png)
 
 Screenshot captured with synthetic data during 2.3.0 release preparation. No automatic installation is performed by this guide.
 

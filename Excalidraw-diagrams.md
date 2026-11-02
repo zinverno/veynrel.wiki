@@ -1,6 +1,6 @@
 # Editable Excalidraw diagrams
 
-> **Veynrel 2.3.0 Stable.**
+> **Veynrel 2.3.1 Stable.**
 
 ## Prerequisites
 
@@ -15,9 +15,9 @@ Enable **Excalidraw 2.29.0**. Diagram generation currently requires **public Ope
 5. Confirm creation of the separate file, then open it in Excalidraw.
 6. Drag a shape, double-click its text to edit, save and reopen. Bound arrows remain attached.
 
-![Real editable Excalidraw result](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/diagram.png)
+![Real editable Excalidraw result](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/diagram.png)
 
-[Native movement and label editing](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/diagram.gif) · [Static edited result](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/diagram-edited.png)
+[Native movement and label editing](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/diagram.gif) · [Static edited result](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/diagram-edited.png)
 
 Workflow demonstration with synthetic notes and controlled responses; not a model-quality benchmark. Native shapes/text/arrows are editable. The screenshot is not generated artwork.
 

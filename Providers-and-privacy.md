@@ -1,6 +1,6 @@
 # Providers and privacy
 
-> **Veynrel 2.3.0 Stable.**
+> **Veynrel 2.3.1 Stable.**
 
 | Feature | What leaves the device |
 | --- | --- |
@@ -18,4 +18,4 @@ Remote endpoints have their own logging, retention and charges. Local cancellati
 
 Settings and operation journals are local plaintext, not encrypted storage. Journals can hold before/after note text and may be copied by vault Sync/backup tools. Never include keys, entire private vaults, private model responses or raw account metadata in issue reports.
 
-[Studio](https://github.com/zinverno/veynrel/wiki/Studio-recipes) · [Recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) · [Security policy](https://github.com/zinverno/veynrel/blob/a82148c225ee9585290a117d5ec36250bb2a6fdd/SECURITY.md)
+[Studio](https://github.com/zinverno/veynrel/wiki/Studio-recipes) · [Recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) · [Security policy](https://github.com/zinverno/veynrel/blob/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/SECURITY.md)

@@ -1,6 +1,6 @@
 # Studio recipes
 
-> **Veynrel 2.3.0 Stable.**
+> **Veynrel 2.3.1 Stable.**
 
 ## Turn a saved note into a useful structure
 
@@ -13,11 +13,19 @@ Prerequisites: a configured language-model connection and saved Markdown notes. 
 5. Check local preservation observations and the exact final output. They flag lexical differences, not factual accuracy or complete meaning preservation.
 6. Keep **separate note** selected, check the destination and confirm creation. Open the result beside the original.
 
-![Review before separate-note creation](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio-review.png)
+![Review before separate-note creation](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/studio-review.png)
 
-![Separate result beside the unchanged source](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio-result.png)
+![Separate result beside the unchanged source](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/studio-result.png)
 
 Workflow demonstration with synthetic notes and controlled responses; not a model-quality benchmark. The source remains unchanged in the separate-result route. The new note contains a source link and result body, not a complete clone with source YAML. New files have no automatic delete/Undo.
+
+## Waiting and incomplete responses
+
+Markdown generation waits up to 90 seconds per request. **Stop waiting** releases Studio immediately; the provider may still finish and charge for the issued request. No automatic retry or continuation is sent.
+
+A nonempty response stopped by the output limit is labelled **Incomplete response: output limit reached**. Read its literal text or use **Copy fragment**. It cannot be selected, applied to a source or created as a result note. In a mixed batch, complete rows remain available for normal Review and guarded writing.
+
+Preview text stays in memory until a new run or plugin restart. History retains the incomplete status, including when other rows were written, and cannot restore the fragment as a successful proposal.
 
 ## Explicit source changes
 
@@ -25,4 +33,4 @@ Select the source destination only deliberately. Supported original frontmatter 
 
 Limits: at most 20 selected files, 24,000 input characters per note, 48,000 output characters, and recipe-specific token limits. Context allowance is a conservative bound, not tokenizer discovery. No automatic retries or repair calls. Training/nutrition structure is not an accuracy or calorie guarantee.
 
-[Native workflow](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio.gif) · [Community](https://github.com/zinverno/veynrel/wiki/Community-library) · [History and recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery)
+[Native workflow](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/studio.gif) · [Community](https://github.com/zinverno/veynrel/wiki/Community-library) · [History and recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery)

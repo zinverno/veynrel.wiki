@@ -1,6 +1,6 @@
 # Recall
 
-> **Veynrel 2.3.0 Stable.**
+> **Veynrel 2.3.1 Stable.**
 
 Recall schedules your authored cards locally. It does not require an LLM.
 
@@ -15,7 +15,7 @@ What does a cache store?::Reusable results.
 Why invalidate it?::The source may have changed.
 ```
 
-![Native Recall with authored synthetic cards](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/recall.png)
+![Native Recall with authored synthetic cards](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/recall.png)
 
 Expected result: a local FSRS schedule that survives restart. Counts in the screenshot belong only to the synthetic fixture; they are not user learning statistics. AI card generation is optional and has a separate provider/data flow. Scheduling cannot guarantee learning outcomes.
 

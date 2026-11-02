@@ -1,6 +1,6 @@
 # Safety, history and recovery
 
-> **Veynrel 2.3.0 Stable.**
+> **Veynrel 2.3.1 Stable.**
 
 ## Choose the correct contract
 
@@ -14,7 +14,7 @@
 
 Studio preparation and generation do not write notes. Review is immutable. Changes to source identity/content, destination collisions, unsaved or unsupported editors, or damaged journals can block writes. Supported original YAML is retained literally for source changes. A separate Markdown result does not copy the source's properties.
 
-![Native review of a source-preserving result](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/studio-review.png)
+![Native review of a source-preserving result](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/studio-review.png)
 
 Synthetic workflow, not an assurance that a model preserved every fact.
 
@@ -24,4 +24,4 @@ Open **Studio → History** to inspect runs and applicable recovery. An interrup
 
 Studio data lives under `<Vault.configDir>/plugins/ai-knowledge-hub/studio/`, including recipes, retained recipe backups, run receipts, operations and creation history. Operation records can contain full before/after text in plaintext. There is no automatic retention cleanup or encryption. Preserve settings, indexes and journals during updates. Other plugins/OS processes can introduce races beyond the tested in-process guards.
 
-For corrupted or uncertain data, stop writes and follow [Troubleshooting](https://github.com/zinverno/veynrel/wiki/Troubleshooting). Detailed storage contracts: [Studio safety reference](https://github.com/zinverno/veynrel/blob/a82148c225ee9585290a117d5ec36250bb2a6fdd/docs/studio-safety-and-recovery.md), [creation recovery](https://github.com/zinverno/veynrel/blob/a82148c225ee9585290a117d5ec36250bb2a6fdd/docs/studio-source-preservation-v1/create-recovery.md).
+For corrupted or uncertain data, stop writes and follow [Troubleshooting](https://github.com/zinverno/veynrel/wiki/Troubleshooting). Detailed storage contracts: [Studio safety reference](https://github.com/zinverno/veynrel/blob/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/docs/studio-safety-and-recovery.md), [creation recovery](https://github.com/zinverno/veynrel/blob/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/docs/studio-source-preservation-v1/create-recovery.md).

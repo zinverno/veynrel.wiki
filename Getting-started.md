@@ -1,6 +1,6 @@
 # Getting started
 
-> **Veynrel 2.3.0 Stable.**
+> **Veynrel 2.3.1 Stable.**
 
 ## Local first
 
@@ -12,7 +12,7 @@ No model or API key is needed for local Health checks or authored-card Recall.
 4. Inspect findings and their source evidence. A small or disconnected note may be intentional.
 5. Add your own cards and open **Review** in the sidebar for [Recall](https://github.com/zinverno/veynrel/wiki/Recall).
 
-![Choose an area in the native workspace](https://raw.githubusercontent.com/zinverno/veynrel/a82148c225ee9585290a117d5ec36250bb2a6fdd/assets/showcase/2.3.0/health.png)
+![Choose an area in the native workspace](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/health.png)
 
 Expected result: local findings and a navigable source list. Synthetic example; no model result is pictured.
 

@@ -1,1 +1,1 @@
-Veynrel 2.3.1 Stable. Maintained from `docs/wiki/` in [zinverno/veynrel](https://github.com/zinverno/veynrel). Synthetic demonstrations do not measure model quality.
+[Latest stable release](https://github.com/zinverno/veynrel/releases/latest) · [2.4.0 candidate notes](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/releases/2.4.0.md) · [2.3.1 guide](https://github.com/zinverno/veynrel/tree/2.3.1/docs/wiki). Native demonstrations use synthetic notes.

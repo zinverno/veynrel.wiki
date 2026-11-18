@@ -1,23 +1,23 @@
 # Veynrel user guide
 
-> **Veynrel 2.3.1 Stable.**
+> **2.4.0 release candidate.** Check the [published releases](https://github.com/zinverno/veynrel/releases/latest) for the stable download. The [2.3.1 guide](https://github.com/zinverno/veynrel/tree/2.3.1/docs/wiki) covers the earlier interface.
 
-Veynrel has two entry points: the **workspace** for vault health, connection review and Recall, and **Studio** for selected-note recipes and editable diagrams.
+Open **Veynrel → Overview** for Vault Check, semantic exploration, Tools, Bulk Audit and Recall. The floating toolbar operates on its original Markdown editor.
 
 [Start without an AI key](https://github.com/zinverno/veynrel/wiki/Getting-started) · [Install or update](https://github.com/zinverno/veynrel/wiki/Installation-and-updates)
 
 | I want to… | Guide |
 | --- | --- |
 | Inspect a vault and possible connections | [Health and connections](https://github.com/zinverno/veynrel/wiki/Vault-health-and-connections) |
-| Structure a saved note | [Studio recipes](https://github.com/zinverno/veynrel/wiki/Studio-recipes) |
-| Install a shared recipe | [Community library](https://github.com/zinverno/veynrel/wiki/Community-library) |
-| Create shapes I can edit | [Excalidraw diagrams](https://github.com/zinverno/veynrel/wiki/Excalidraw-diagrams) |
+| Archived 2.3.1 Studio recipes | [Studio recipes](https://github.com/zinverno/veynrel/wiki/Studio-recipes) |
+| Archived 2.3.1 online catalog | [Community library](https://github.com/zinverno/veynrel/wiki/Community-library) |
+| Use diagrams in public 2.3.1 only | [Legacy Excalidraw guide](https://github.com/zinverno/veynrel/wiki/Excalidraw-diagrams) |
 | Review authored flashcards | [Recall](https://github.com/zinverno/veynrel/wiki/Recall) |
 | Understand what leaves my device | [Providers and privacy](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy) |
 | Understand writes and recovery | [Safety and history](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) |
 
-![Native workspace](https://raw.githubusercontent.com/zinverno/veynrel/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/assets/showcase/2.3.0/health.png)
+![Native workspace](https://raw.githubusercontent.com/zinverno/veynrel/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/product-ux/evidence/visual-reference/after/after-overview-dark-1280.png)
 
 Synthetic vault in real Obsidian; counts describe this fixture only. Model demonstrations elsewhere use controlled responses, not a quality benchmark.
 
-[Help](https://github.com/zinverno/veynrel/wiki/Troubleshooting) · [Contributing](https://github.com/zinverno/veynrel/wiki/Contributing) · [Release notes](https://github.com/zinverno/veynrel/blob/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/docs/releases/2.3.1.md)
+[Help](https://github.com/zinverno/veynrel/wiki/Troubleshooting) · [Contributing](https://github.com/zinverno/veynrel/wiki/Contributing) · [Release notes](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/releases/2.4.0.md)

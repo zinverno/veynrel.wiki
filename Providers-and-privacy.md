@@ -1,15 +1,15 @@
 # Providers and privacy
 
-> **Veynrel 2.3.1 Stable.**
+> **2.4.0 release candidate.** Check the [published releases](https://github.com/zinverno/veynrel/releases/latest) for the stable download. The [2.3.1 guide](https://github.com/zinverno/veynrel/tree/2.3.1/docs/wiki) covers the earlier interface.
 
 | Feature | What leaves the device |
 | --- | --- |
 | Local Health, topology, Recall, existing-index views | No LLM request for these operations |
 | Semantic index and text search | Note chunks or query to the selected embedding endpoint; Ollama may be local |
-| Markdown recipes, pair analysis, other generative tools | Disclosed selected inputs and instructions to the configured model endpoint |
-| Diagram capability discovery | Model/endpoint metadata request to public OpenRouter; no note body or authorization in discovery |
-| Diagram generation | Selected source and structured request after consent |
-| Community | Public catalog and recipe GETs; no note bodies or provider keys |
+| Style, Recall generation, pair analysis and other generative tools | Disclosed selected inputs and instructions to the configured model endpoint |
+| 2.3.1 only: diagram capability discovery | Model/endpoint metadata request to public OpenRouter; no note body or authorization in discovery |
+| 2.3.1 only: diagram generation | Selected source and structured request after consent |
+| 2.3.1 only: online Community | Public catalog and recipe GETs; no note bodies or provider keys |
 | Optional Companion | Configured mirror to the selected server, under its own opt-in contract |
 
 Local Health and Recall need no API key. An installed recipe is data, not a model execution. The first semantic index build is explicit, but configured incremental indexing can subsequently run on changes. Review your settings before using a sensitive vault.
@@ -18,4 +18,4 @@ Remote endpoints have their own logging, retention and charges. Local cancellati
 
 Settings and operation journals are local plaintext, not encrypted storage. Journals can hold before/after note text and may be copied by vault Sync/backup tools. Never include keys, entire private vaults, private model responses or raw account metadata in issue reports.
 
-[Studio](https://github.com/zinverno/veynrel/wiki/Studio-recipes) · [Recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) · [Security policy](https://github.com/zinverno/veynrel/blob/cd9e8fc4048b4a17d0dc68993bd8b340d9da4720/SECURITY.md)
+[Studio](https://github.com/zinverno/veynrel/wiki/Studio-recipes) · [Recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) · [Security policy](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/SECURITY.md)

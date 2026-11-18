@@ -16,8 +16,8 @@ Open **Veynrel → Overview** for Vault Check, semantic exploration, Tools, Bulk
 | Understand what leaves my device | [Providers and privacy](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy) |
 | Understand writes and recovery | [Safety and history](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) |
 
-![Native workspace](https://raw.githubusercontent.com/zinverno/veynrel/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/product-ux/evidence/visual-reference/after/after-overview-dark-1280.png)
+![Native workspace](https://raw.githubusercontent.com/zinverno/veynrel/ef659ba765fe3d5864d51cf6b7751c4354bd8973/docs/product-ux/evidence/visual-reference/after/after-overview-dark-1280.png)
 
 Synthetic vault in real Obsidian; counts describe this fixture only. Model demonstrations elsewhere use controlled responses, not a quality benchmark.
 
-[Help](https://github.com/zinverno/veynrel/wiki/Troubleshooting) · [Contributing](https://github.com/zinverno/veynrel/wiki/Contributing) · [Release notes](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/releases/2.4.0.md)
+[Help](https://github.com/zinverno/veynrel/wiki/Troubleshooting) · [Contributing](https://github.com/zinverno/veynrel/wiki/Contributing) · [Release notes](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/docs/releases/2.4.0.md)

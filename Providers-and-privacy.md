@@ -18,4 +18,4 @@ Remote endpoints have their own logging, retention and charges. Local cancellati
 
 Settings and operation journals are local plaintext, not encrypted storage. Journals can hold before/after note text and may be copied by vault Sync/backup tools. Never include keys, entire private vaults, private model responses or raw account metadata in issue reports.
 
-[Studio](https://github.com/zinverno/veynrel/wiki/Studio-recipes) · [Recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) · [Security policy](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/SECURITY.md)
+[Studio](https://github.com/zinverno/veynrel/wiki/Studio-recipes) · [Recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery) · [Security policy](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/SECURITY.md)

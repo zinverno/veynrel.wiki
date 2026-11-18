@@ -1,6 +1,6 @@
 # Recall
 
-Recall schedules study questions and vocabulary locally using the same FSRS scheduler. Reviewing existing material needs no model, embeddings or API key. This guide describes the **2.4.0 release candidate**, not a published stable release. Read the [upgrade and recovery instructions](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/releases/2.4.0.md) before migrating an existing Recall database.
+Recall schedules study questions and vocabulary locally using the same FSRS scheduler. Reviewing existing material needs no model, embeddings or API key. This guide describes the **2.4.0 release candidate**, not a published stable release. Read the [upgrade and recovery instructions](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/docs/releases/2.4.0.md) before migrating an existing Recall database.
 
 ## Study topics
 
@@ -71,4 +71,4 @@ Saved prose edits with no Recall changes do not rewrite metadata, trigger migrat
 
 Schema v4 reads valid v1/v2/v3, including transitional v2 coverage. Existing IDs and schedules remain intact. Loading migrates only in memory; the first mutation saves and verifies exact original JSON contents in a unique `recall/cards.pre-v4-*.json` before rewriting. Corrupt/future schemas remain write-blocked. The 10,000-card and storage-size limits include retired cards and both vocabulary directions. FSRS formulas are unchanged.
 
-[Verification and limitations](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/recall-topics/verification.md) · [Getting started](https://github.com/zinverno/veynrel/wiki/Getting-started) · [Privacy](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy)
+[Verification and limitations](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/docs/recall-topics/verification.md) · [Getting started](https://github.com/zinverno/veynrel/wiki/Getting-started) · [Privacy](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy)

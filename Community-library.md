@@ -10,7 +10,7 @@ Open **Veynrel Studio → Community**. The local library works independently of 
 4. Open it in Library, select saved notes and follow the separate preparation/consent/Review flow.
 5. Check for updates explicitly. Review differences and local edits; there are no silent updates.
 
-![Community recipe details](https://raw.githubusercontent.com/zinverno/veynrel/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/assets/showcase/2.3.0/community.png)
+![Community recipe details](https://raw.githubusercontent.com/zinverno/veynrel/ef659ba765fe3d5864d51cf6b7751c4354bd8973/assets/showcase/2.3.0/community.png)
 
 Real native UI and public recipe metadata. Any subsequent generation shown in the media uses synthetic notes and controlled responses, not a model-quality benchmark.
 

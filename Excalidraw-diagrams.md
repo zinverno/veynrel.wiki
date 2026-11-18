@@ -15,9 +15,9 @@ Enable **Excalidraw 2.29.0**. Diagram generation currently requires **public Ope
 5. Confirm creation of the separate file, then open it in Excalidraw.
 6. Drag a shape, double-click its text to edit, save and reopen. Bound arrows remain attached.
 
-![Real editable Excalidraw result](https://raw.githubusercontent.com/zinverno/veynrel/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/assets/showcase/2.3.0/diagram.png)
+![Real editable Excalidraw result](https://raw.githubusercontent.com/zinverno/veynrel/ef659ba765fe3d5864d51cf6b7751c4354bd8973/assets/showcase/2.3.0/diagram.png)
 
-[Native movement and label editing](https://raw.githubusercontent.com/zinverno/veynrel/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/assets/showcase/2.3.0/diagram.gif) · [Static edited result](https://raw.githubusercontent.com/zinverno/veynrel/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/assets/showcase/2.3.0/diagram-edited.png)
+[Native movement and label editing](https://raw.githubusercontent.com/zinverno/veynrel/ef659ba765fe3d5864d51cf6b7751c4354bd8973/assets/showcase/2.3.0/diagram.gif) · [Static edited result](https://raw.githubusercontent.com/zinverno/veynrel/ef659ba765fe3d5864d51cf6b7751c4354bd8973/assets/showcase/2.3.0/diagram-edited.png)
 
 Workflow demonstration with synthetic notes and controlled responses; not a model-quality benchmark. Native shapes/text/arrows are editable. The screenshot is not generated artwork.
 

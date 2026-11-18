@@ -21,4 +21,4 @@ Native evidence is Linux desktop with built-in themes. Narrow desktop captures a
 
 Two deliberate `fetch` advisories remain: streaming AI transport and bounded Community transport. GitHub CI is distinct from Obsidian's authenticated hosted Preview. No zero-scanner-finding or complete Stylelint-compliance claim is made.
 
-[Support and safe bug reports](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/SUPPORT.md) · [Providers](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy)
+[Support and safe bug reports](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/SUPPORT.md) · [Providers](https://github.com/zinverno/veynrel/wiki/Providers-and-privacy)

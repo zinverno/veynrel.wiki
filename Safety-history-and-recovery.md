@@ -15,7 +15,7 @@
 
 In 2.3.1, Studio preparation and generation do not write notes. Review is immutable. Changes to source identity/content, destination collisions, unsaved or unsupported editors, or damaged journals can block writes. Supported original YAML is retained literally for source changes. A separate Markdown result does not copy the source's properties.
 
-![Native review of a source-preserving result](https://raw.githubusercontent.com/zinverno/veynrel/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/assets/showcase/2.3.0/studio-review.png)
+![Native review of a source-preserving result](https://raw.githubusercontent.com/zinverno/veynrel/ef659ba765fe3d5864d51cf6b7751c4354bd8973/assets/showcase/2.3.0/studio-review.png)
 
 Synthetic workflow, not an assurance that a model preserved every fact.
 
@@ -25,4 +25,4 @@ In 2.3.1, open **Studio → History** to inspect Markdown runs and applicable re
 
 Studio data lives under `<Vault.configDir>/plugins/ai-knowledge-hub/studio/`, including recipes, retained recipe backups, run receipts, operations and creation history. Operation records can contain full before/after text in plaintext. There is no automatic retention cleanup or encryption. Preserve settings, indexes and journals during updates. Other plugins/OS processes can introduce races beyond the tested in-process guards.
 
-For corrupted or uncertain data, stop writes and follow [Troubleshooting](https://github.com/zinverno/veynrel/wiki/Troubleshooting). Detailed storage contracts: [Studio safety reference](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/studio-safety-and-recovery.md), [creation recovery](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/studio-source-preservation-v1/create-recovery.md).
+For corrupted or uncertain data, stop writes and follow [Troubleshooting](https://github.com/zinverno/veynrel/wiki/Troubleshooting). Detailed storage contracts: [Studio safety reference](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/docs/studio-safety-and-recovery.md), [creation recovery](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/docs/studio-source-preservation-v1/create-recovery.md).

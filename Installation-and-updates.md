@@ -15,6 +15,6 @@ For manual installation download `main.js`, `manifest.json`, `styles.css` from t
 3. Preserve `data.json`, semantic indexes, Recall state, decisions, `studio/` and other journals. Do not delete or replace the plugin directory.
 4. Restart Obsidian, enable the plugin if necessary, and verify settings and existing local state before starting new work.
 
-2.4.0 requires Obsidian 1.13.7. Older compatible clients retain the 2.3.1 fallback (1.8.7). Both manifests permit mobile installations. Native verification used Linux desktop. Before a downgrade, archive any new edits and restore the complete pre-upgrade snapshot. [Migration details](https://github.com/zinverno/veynrel/blob/ad8b96cdb98b4e510a9d4681c43e9f016ac42222/docs/releases/2.4.0.md).
+2.4.0 requires Obsidian 1.13.7. Older compatible clients retain the 2.3.1 fallback (1.8.7). Both manifests permit mobile installations. Native verification used Linux desktop. Before a downgrade, archive any new edits and restore the complete pre-upgrade snapshot. [Migration details](https://github.com/zinverno/veynrel/blob/ef659ba765fe3d5864d51cf6b7751c4354bd8973/docs/releases/2.4.0.md).
 
 [First tasks](https://github.com/zinverno/veynrel/wiki/Getting-started) · [Recovery](https://github.com/zinverno/veynrel/wiki/Safety-history-and-recovery)
